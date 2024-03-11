@@ -1,3 +1,13 @@
+system-config-printer (1.5.18-1+grm4u1) unstable; urgency=medium
+
+  [ jongkyung.woo ]
+  * [f9c5a5f8] Rebuild on gooroom-4.0
+
+  [ cjheo ]
+  * [0da0041e] Added patch to fix security vulnerability (CWE-134)
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 11 Mar 2024 10:46:37 +0900
+
 system-config-printer (1.5.18-1) unstable; urgency=medium
 
   [ Jeremy Bicha ]
