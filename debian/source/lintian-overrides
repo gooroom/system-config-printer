@@ -1,0 +1,6 @@
+# Gooroom local package - not intended for Debian upload
+system-config-printer source: no-nmu-in-changelog
+system-config-printer source: source-nmu-has-incorrect-version-number
+system-config-printer source: latest-debian-changelog-entry-without-new-date
+# Ubuntu-specific field for tracking original maintainer
+system-config-printer source: unknown-field XSBC-Original-Maintainer

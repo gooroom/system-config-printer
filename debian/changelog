@@ -1,3 +1,10 @@
+system-config-printer (1.5.18-4+grm5~alpha1) gooroom-5.0-unstable; urgency=medium
+
+  * local package: Rebased on Debian Trixie
+  * Keep Gooroom CWE-134 security patch
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Tue, 28 Jan 2026 12:08:00 +0900
+
 system-config-printer (1.5.18-4) unstable; urgency=medium
 
   * Add Build-Depends: python3-setuptools (Closes: #1080811)
