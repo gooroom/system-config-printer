@@ -1,12 +1,38 @@
-system-config-printer (1.5.18-1+grm4u1) unstable; urgency=medium
+system-config-printer (1.5.18-4) unstable; urgency=medium
 
-  [ jongkyung.woo ]
-  * [f9c5a5f8] Rebuild on gooroom-4.0
+  * Add Build-Depends: python3-setuptools (Closes: #1080811)
+  * Bump Standards Version to 4.7.0
+  * Run wrap-and-sort
 
-  [ cjheo ]
-  * [0da0041e] Added patch to fix security vulnerability (CWE-134)
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Thu, 13 Mar 2025 19:41:43 -0400
 
- -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 11 Mar 2024 10:46:37 +0900
+system-config-printer (1.5.18-3) unstable; urgency=medium
+
+  * Team upload.
+  * Install udev files and systemd units into /usr
+  * Add versioned Build-Depends on debhelper (>= 13.11.6)
+  * Drop obsolete Breaks/Replaces from pre-oldstable
+
+ -- Michael Biebl <biebl@debian.org>  Thu, 06 Jun 2024 17:58:59 +0200
+
+system-config-printer (1.5.18-2) unstable; urgency=medium
+
+  [ Matthias Klose ]
+  * Drop build dependency on python3-distutils (Closes: #1065970)
+
+  [ Jeremy Bícha ]
+  * Stop using debian/control.in and dh_gnome_clean
+  * Bump Standards-Version to 4.6.2
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 13 Apr 2024 08:17:01 -0400
+
+system-config-printer (1.5.18-1.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Fix installation of cupshelpers module with Python 3.12. Patch taken from
+    Ubuntu 1.5.18-1ubuntu6 upload by Till Kamppeter (Closes: #1054795).
+
+ -- Peter Michael Green <plugwash@debian.org>  Fri, 12 Apr 2024 23:24:56 +0000
 
 system-config-printer (1.5.18-1) unstable; urgency=medium
 

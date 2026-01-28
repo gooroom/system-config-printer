@@ -10,8 +10,8 @@ export DEB_LDFLAGS_MAINT_APPEND = -Wl,-O1 -Wl,-z,defs
 
 override_dh_auto_configure:
 	dh_auto_configure -- --with-udev-rules \
-		             --with-udevdir=/lib/udev \
-		             --with-systemdsystemunitdir=/lib/systemd/system \
+		             --with-udevdir=/usr/lib/udev \
+		             --with-systemdsystemunitdir=/usr/lib/systemd/system \
 			     --with-cups-serverbin-dir=/usr/lib/cups
 
 override_dh_python3:
@@ -40,6 +40,8 @@ override_dh_gencontrol:
 	dh_gencontrol -- \
 		-Vpysmbc:Recommends="python3-smbc"
 endif
+
+override_dh_gnome_clean:
 
 # We need a refreshed .pot file since the Ubuntu changes include translatable strings
 override_dh_translations:
